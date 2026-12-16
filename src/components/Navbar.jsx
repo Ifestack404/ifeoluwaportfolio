@@ -5,6 +5,7 @@ import { brand, navLinks } from '../data/site'
 export default function Navbar() {
   const { pathname } = useLocation()
   const [menuOpen, setMenuOpen] = useState(false)
+  const [logoRun, setLogoRun] = useState(0)
   const [scrolled, setScrolled] = useState(false)
   const [theme, setTheme] = useState(
     () => document.documentElement.dataset.theme || 'dark',
@@ -34,10 +35,25 @@ export default function Navbar() {
   return (
     <header className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
       <div className="container navbar__inner">
-        <Link to="/" className="navbar__brand">
-          <span className="navbar__logo">I</span>
+        <Link
+          to="/"
+          className="navbar__brand"
+          aria-label={`${brand.name} — home`}
+          onMouseEnter={() => setLogoRun((value) => value + 1)}
+        >
+          <span className="navbar__logo" aria-hidden="true">I</span>
           <span className="navbar__brand-text">
-            <strong>{brand.name}</strong>
+            <strong className="navbar__wordmark" key={logoRun} aria-hidden="true">
+              {brand.name.split('').map((letter, i) => (
+                <span
+                  key={`${letter}-${i}`}
+                  className={`navbar__letter${i > 3 ? ' navbar__letter--accent' : ''}`}
+                  style={{ animationDelay: `${i * 70}ms` }}
+                >
+                  {letter === ' ' ? '\u00A0' : letter}
+                </span>
+              ))}
+            </strong>
             <small>{brand.tagline}</small>
           </span>
         </Link>
@@ -72,7 +88,7 @@ export default function Navbar() {
         </button>
 
         <Link to="/contact" className="btn btn--primary navbar__cta">
-          Hire Me
+          Start a Project
         </Link>
 
         <button

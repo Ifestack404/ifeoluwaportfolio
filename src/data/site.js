@@ -41,6 +41,7 @@ export const navLinks = [
   { path: '/about', label: 'About' },
   { path: '/services', label: 'Services' },
   { path: '/projects', label: 'Projects' },
+  { path: '/skills', label: 'Skills' },
   { path: '/contact', label: 'Contact' },
 ]
 
@@ -62,6 +63,11 @@ export const pageMeta = {
     title: `Portfolio | ${brand.name}`,
     description:
       'Review live demos and personal projects I designed and developed — then hire with a clear picture of the standard.',
+  },
+  skills: {
+    title: `Skills | ${brand.name}`,
+    description:
+      'React, Supabase, Paystack/Korapay, AI tools and automation — the stack behind IFE STACK builds, grouped by what it does for your project.',
   },
   contact: {
     title: `Contact | ${brand.name}`,
@@ -154,6 +160,65 @@ export const projects = [
     githubUrl: null,
     featured: true,
     accent: '#22c55e',
+  },
+]
+
+export const skillCategories = [
+  {
+    id: 'build',
+    icon: '🚀',
+    title: 'Build Products Fast',
+    description: 'MVPs, web apps and websites that look premium on any screen.',
+    tools: ['React', 'Vite', 'JavaScript', 'HTML & CSS', 'Responsive UI'],
+    includes: [
+      'Landing pages that turn visitors into enquiries',
+      'Dashboards and product interfaces people understand fast',
+      'Mobile-first layouts tested on real phones',
+      'Clean handover — you keep the source code',
+    ],
+    proof: 'CineStream and Maison D\'Or concept demos, live to click through.',
+  },
+  {
+    id: 'backend',
+    icon: '🗄️',
+    title: 'Backend & Data',
+    description: 'Accounts, databases and storage behind your product.',
+    tools: ['Supabase', 'Postgres', 'Auth', 'Storage', 'REST APIs'],
+    includes: [
+      'User accounts, login and protected pages',
+      'Databases for products, bookings, orders and content',
+      'File and image uploads that just work',
+      'Admin views so you can manage your own data',
+    ],
+    proof: 'Supabase in my current build stack, deployed on Vercel.',
+  },
+  {
+    id: 'payments',
+    icon: '💳',
+    title: 'Payments & Integrations',
+    description: 'Get paid online and connect the tools you already use.',
+    tools: ['Paystack', 'Korapay', 'Webhooks', 'WhatsApp', 'Forms'],
+    includes: [
+      'Card and transfer checkout for Nigerian customers',
+      'Payment confirmation handled properly, not just a button',
+      'Forms that land in your email or WhatsApp',
+      'Third-party APIs connected to your product',
+    ],
+    proof: 'Paystack and Korapay in my stack; live contact and lead forms on DonAI.',
+  },
+  {
+    id: 'ai',
+    icon: '🤖',
+    title: 'AI & Automation',
+    description: 'AI features and workflows that save you hours every week.',
+    tools: ['AI APIs', 'Chatbots', 'Automation', 'GitHub', 'Vercel'],
+    includes: [
+      'Chatbots that answer customers from your own content',
+      'Automated follow-ups, summaries and reports',
+      'AI-assisted building for faster, cheaper MVPs',
+      'Deployment and updates handled end to end',
+    ],
+    proof: 'This portfolio — built, animated and deployed with an AI workflow.',
   },
 ]
 

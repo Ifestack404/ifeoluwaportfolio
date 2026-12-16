@@ -8,7 +8,15 @@
       name="description"
       content="Professional web developer portfolio — custom websites built from scratch for businesses and buyers."
     />
-    <meta name="theme-color" content="#0b0f14" />
+    <meta name="theme-color" content="#171a1d" />
+    <script>
+      (function () {
+        var saved = null
+        try { saved = localStorage.getItem('ife-theme') } catch (e) {}
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+        document.documentElement.dataset.theme = theme
+      })()
+    </script>
     <title>IFE STACK | AI Builder & Web Developer</title>
   </head>
   <body>

@@ -21,6 +21,158 @@
   --nav-h: 80px;
 }
 
+/* Light mode */
+:root {
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #faf6ef;
+  --bg-alt: #f3ecdf;
+  --surface: #ffffff;
+  --surface-hover: #f7f1e6;
+  --border: rgba(60, 45, 30, 0.16);
+  --text: #5c554b;
+  --text-strong: #211c16;
+  --accent: #c05f36;
+  --accent-2: #b9834a;
+  --accent-dim: rgba(192, 95, 54, 0.12);
+  --success: #4d7a55;
+  --shadow: 0 24px 48px rgba(80, 55, 30, 0.14);
+}
+
+:root[data-theme='light'] .navbar--scrolled {
+  background: rgba(250, 246, 239, 0.88);
+}
+
+:root[data-theme='light'] .hero__status {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+:root[data-theme='light'] .btn--outline:hover {
+  border-color: rgba(60, 45, 30, 0.3);
+}
+
+:root[data-theme='light'] .portfolio-card__preview,
+:root[data-theme='light'] .portfolio-card__stage {
+  background: #efe7d8;
+}
+
+:root[data-theme='light'] .footer__cta {
+  background: linear-gradient(135deg, var(--surface), #f3ecdf);
+}
+
+:root[data-theme='light'] .hero-marquee__row {
+  opacity: 0.28;
+}
+
+.navbar__theme {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.navbar__theme:hover {
+  transform: translateY(-1px);
+  background: var(--surface-hover);
+}
+
+body,
+.section--alt,
+.page-header,
+.footer,
+.navbar {
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+/* Concept cards in the hero marquee: builds I have not made yet */
+.hero-marquee__concept {
+  width: 280px;
+  height: 175px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: var(--text-strong);
+  background: linear-gradient(
+    145deg,
+    hsl(var(--hue) 55% 32% / 0.85),
+    hsl(calc(var(--hue) + 40) 60% 20% / 0.9)
+  );
+}
+
+:root[data-theme='light'] .hero-marquee__concept {
+  background: linear-gradient(
+    145deg,
+    hsl(var(--hue) 75% 88%),
+    hsl(calc(var(--hue) + 40) 70% 78%)
+  );
+}
+
+.hero-marquee__concept-icon {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.hero-marquee__concept strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.hero-marquee__concept-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.hero-marquee__concept-bars {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-marquee__concept-bars i {
+  display: block;
+  height: 8px;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.22;
+}
+
+.hero-marquee__concept-bars i:nth-child(1) { width: 82%; }
+.hero-marquee__concept-bars i:nth-child(2) { width: 64%; }
+.hero-marquee__concept-bars i:nth-child(3) { width: 45%; }
+
+@media (max-width: 720px) {
+  .hero-marquee__concept {
+    width: 190px;
+    height: 120px;
+    padding: 0.8rem 0.9rem;
+  }
+  .hero-marquee__concept strong {
+    font-size: 0.95rem;
+  }
+  .navbar__theme {
+    margin-left: auto;
+  }
+}
+
+
 body {
   font-family: var(--font);
   font-size: 1rem;

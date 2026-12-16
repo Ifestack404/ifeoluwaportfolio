@@ -6,6 +6,20 @@ export default function Navbar() {
   const { pathname } = useLocation()
   const [menuOpen, setMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [theme, setTheme] = useState(
+    () => document.documentElement.dataset.theme || 'dark',
+  )
+
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark'
+    setTheme(next)
+    document.documentElement.dataset.theme = next
+    try {
+      localStorage.setItem('ife-theme', next)
+    } catch {
+      // storage unavailable; theme still applies for this visit
+    }
+  }
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24)
@@ -46,6 +60,16 @@ export default function Navbar() {
             ))}
           </ul>
         </nav>
+
+        <button
+          type="button"
+          className="navbar__theme"
+          onClick={toggleTheme}
+          aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+          title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
+        >
+          {theme === 'dark' ? '☀️' : '🌙'}
+        </button>
 
         <Link to="/contact" className="btn btn--primary navbar__cta">
           Hire Me

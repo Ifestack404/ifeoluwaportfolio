@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#161214"/>
+<image href="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" width="800" height="500" preserveAspectRatio="xMidYMid slice" opacity="0.75"/>
+<rect width="800" height="500" fill="#0a0604" opacity="0.45"/>
+<text x="56" y="300" font-family="system-ui,sans-serif" font-size="58" font-weight="900" fill="#fff">VELVET THREAD</text>
+<text x="58" y="342" font-family="system-ui,sans-serif" font-size="21" fill="#f0c9a6">US × Nigeria fashion store · Multi-page · shadcn/ui</text>
+<rect x="56" y="376" width="330" height="42" rx="21" fill="#c0392b"/>
+<text x="221" y="404" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="800" fill="#fff">Shop · Cart · Checkout · Admin</text>
+</svg>

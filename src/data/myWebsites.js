@@ -5,6 +5,15 @@
 
 export const myWebsites = [
   {
+    id: 7,
+    name: 'Velvet Thread',
+    url: 'https://velvet-thread-rho.vercel.app/',
+    image: '/portfolio/velvet-thread.svg',
+    category: 'Concept demo · E-commerce',
+    description:
+      'A multi-page American–Nigerian clothing store: 36 styles, USD/NGN toggle, carousel hero, filters, product pages, cart with promo codes, checkout, order tracking, wishlist, lookbook and an admin dashboard — built with a full shadcn/ui component system.',
+  },
+  {
     id: 6,
     name: 'World Globe',
     url: 'https://map-website-gold.vercel.app/?country=Nigeria',

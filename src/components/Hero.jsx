@@ -1,7 +1,7 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { profile, stats } from '../data/site'
 import { myWebsites } from '../data/myWebsites'
-import LogoHeroCanvas from './LogoHeroCanvas'
 
 // Built work (real screenshots) mixed with things I can build next
 // (concept cards) — so the hero shows range, not only past projects.
@@ -68,6 +68,76 @@ function MarqueeRow({ reverse = false }) {
   )
 }
 
+
+// Foreground partner to the marquee: one big card cycling through the same
+// built + future builds, so the whole hero moves as one piece.
+function HeroShowcase() {
+  const [index, setIndex] = useState(0)
+  const [paused, setPaused] = useState(false)
+
+  useEffect(() => {
+    if (paused) return undefined
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
+    const timer = setInterval(
+      () => setIndex((value) => (value + 1) % marqueeItems.length),
+      3200,
+    )
+    return () => clearInterval(timer)
+  }, [paused])
+
+  const item = marqueeItems[index]
+  const next = marqueeItems[(index + 1) % marqueeItems.length]
+
+  return (
+    <div
+      className="hero-showcase"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+    >
+      <div className="hero-showcase__stack" aria-hidden="true">
+        <span className="hero-showcase__ghost hero-showcase__ghost--back" />
+        <span className="hero-showcase__ghost hero-showcase__ghost--mid" />
+      </div>
+      <div className="hero-showcase__card" key={item.id}>
+        {item.type === 'shot' ? (
+          <>
+            <img src={item.image} alt="" width={640} height={400} />
+            <div className="hero-showcase__caption">
+              <strong>{item.name}</strong>
+              <span>{item.category}</span>
+            </div>
+          </>
+        ) : (
+          <div
+            className="hero-showcase__concept"
+            style={{ '--hue': item.hue }}
+          >
+            <span className="hero-showcase__concept-icon">{item.icon}</span>
+            <strong>{item.title}</strong>
+            <span className="hero-marquee__concept-tag">I can build this</span>
+            <span className="hero-marquee__concept-bars" aria-hidden="true">
+              <i />
+              <i />
+              <i />
+            </span>
+          </div>
+        )}
+      </div>
+      <div className="hero-showcase__meta">
+        <span className="hero-showcase__dots" aria-hidden="true">
+          {marqueeItems.map((entry, i) => (
+            <i key={entry.id} className={i === index ? 'is-active' : ''} />
+          ))}
+        </span>
+        <span className="hero-showcase__next">
+          Next: {next.type === 'shot' ? next.name : next.title}
+        </span>
+      </div>
+      <span className="hero-showcase__badge">MVPs · Web Apps · Automations</span>
+    </div>
+  )
+}
+
 export default function Hero() {
   return (
     <section className="hero section">
@@ -110,7 +180,7 @@ export default function Hero() {
           </dl>
         </div>
 
-        <LogoHeroCanvas />
+        <HeroShowcase />
       </div>
     </section>
   )

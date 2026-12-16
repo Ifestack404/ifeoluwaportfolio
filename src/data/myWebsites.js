@@ -5,6 +5,15 @@
 
 export const myWebsites = [
   {
+    id: 6,
+    name: 'World Globe',
+    url: 'https://map-website-gold.vercel.app/?country=Nigeria',
+    image: '/portfolio/world-globe.svg',
+    category: 'Interactive 3D · Data product',
+    description:
+      'A full 3D Earth you can spin 360° — search or click any country for its story, quiz mode, night lights, live ISS + earthquake data, flight arcs and country compare. Proof I can build rich, data-driven products.',
+  },
+  {
     id: 5,
     name: 'StackChat AI',
     url: 'https://github.com/Ifestack404/Stack-ai',

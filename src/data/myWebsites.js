@@ -8,7 +8,7 @@ export const myWebsites = [
     id: 7,
     name: 'Velvet Thread',
     url: 'https://velvet-thread-rho.vercel.app/',
-    image: '/portfolio/velvet-thread.svg',
+    image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80',
     category: 'Concept demo · E-commerce',
     description:
       'A multi-page American–Nigerian clothing store: 36 styles, USD/NGN toggle, carousel hero, filters, product pages, cart with promo codes, checkout, order tracking, wishlist, lookbook and an admin dashboard — built with a full shadcn/ui component system.',

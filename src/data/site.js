@@ -76,7 +76,7 @@ export const pageMeta = {
 }
 
 export const stats = [
-  { value: '3', label: 'Live demos to review' },
+  { value: '4', label: 'Live demos to review' },
   { value: '2–4 wks', label: 'Typical turnaround' },
   { value: '24 hrs', label: 'Usual reply time' },
 ]

@@ -5,6 +5,15 @@
 
 export const myWebsites = [
   {
+    id: 5,
+    name: 'StackChat AI',
+    url: 'https://github.com/Ifestack404/Stack-ai',
+    image: '/portfolio/stackchat.svg',
+    category: 'Concept demo · AI chatbot',
+    description:
+      'An AI chatbot for businesses — answers customer questions instantly, captures leads, and hands off to WhatsApp. Live demo with restaurant, salon and store modes.',
+  },
+  {
     id: 2,
     name: 'CineStream',
     url: 'https://cinestream-1a4a.vercel.app/',

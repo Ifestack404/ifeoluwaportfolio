@@ -2337,3 +2337,6 @@ p {
   .navbar__brand-text strong.navbar__wordmark { font-size: 1.08rem; }
   .navbar__brand-text small { display: none; }
 }
+
+/* About photo card sits on a dark overlay in both themes — keep its text light */
+.about__photo-meta strong { color: #fff; }

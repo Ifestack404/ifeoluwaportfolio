@@ -73,27 +73,21 @@ function MarqueeRow({ reverse = false }) {
 // built + future builds, so the whole hero moves as one piece.
 function HeroShowcase() {
   const [index, setIndex] = useState(0)
-  const [paused, setPaused] = useState(false)
 
   useEffect(() => {
-    if (paused) return undefined
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
     const timer = setInterval(
       () => setIndex((value) => (value + 1) % marqueeItems.length),
       2200,
     )
     return () => clearInterval(timer)
-  }, [paused])
+  }, [])
 
   const item = marqueeItems[index]
   const next = marqueeItems[(index + 1) % marqueeItems.length]
 
   return (
-    <div
-      className="hero-showcase"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-    >
+    <div className="hero-showcase">
       <div className="hero-showcase__stack" aria-hidden="true">
         <span className="hero-showcase__ghost hero-showcase__ghost--back" />
         <span className="hero-showcase__ghost hero-showcase__ghost--mid" />

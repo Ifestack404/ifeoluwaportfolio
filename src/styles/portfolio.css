@@ -622,10 +622,6 @@ p {
   animation-direction: reverse;
 }
 
-.hero:hover .hero-marquee__track {
-  animation-play-state: paused;
-}
-
 .hero-marquee__track img {
   width: 280px;
   height: 175px;

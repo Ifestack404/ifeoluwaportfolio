@@ -46,7 +46,7 @@ export const navLinks = [
 
 export const pageMeta = {
   home: {
-    title: `${brand.name} | Custom Website Developer`,
+    title: `${brand.name} | AI Builder & Web Developer`,
     description: brand.description,
   },
   about: {
@@ -61,7 +61,7 @@ export const pageMeta = {
   projects: {
     title: `Portfolio | ${brand.name}`,
     description:
-      'Review live websites I designed and developed from scratch — then hire with confidence.',
+      'Review live demos and personal projects I designed and developed — then hire with a clear picture of the standard.',
   },
   contact: {
     title: `Contact | ${brand.name}`,

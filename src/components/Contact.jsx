@@ -2,21 +2,37 @@ import { useState } from 'react'
 import { profile } from '../data/site'
 
 export default function Contact() {
-  const [form, setForm] = useState({ name: '', email: '', message: '' })
-  const [status, setStatus] = useState(null)
+  const [form, setForm] = useState({ name: '', email: '', message: '', company: '' })
+  const [status, setStatus] = useState(null) // null | sending | success | error
 
   const handleChange = (e) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }))
   }
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault()
-    const subject = encodeURIComponent(`Project inquiry from ${form.name}`)
-    const body = encodeURIComponent(
-      `Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`,
-    )
-    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`
-    setStatus('success')
+    if (form.company) return // honeypot: bots fill this, humans never see it
+    setStatus('sending')
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${profile.email}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          message: form.message,
+          _subject: `New project inquiry from ${form.name} — IFE STACK portfolio`,
+          _template: 'table',
+          _captcha: 'false',
+        }),
+      })
+      const data = await response.json().catch(() => ({}))
+      if (!response.ok || data.success === 'false') throw new Error('send failed')
+      setStatus('success')
+      setForm({ name: '', email: '', message: '', company: '' })
+    } catch {
+      setStatus('error')
+    }
   }
 
   return (
@@ -96,12 +112,27 @@ export default function Contact() {
                 onChange={handleChange}
               />
             </label>
-            <button type="submit" className="btn btn--primary btn--full">
-              Send Message
+            <input
+              type="text"
+              name="company"
+              value={form.company}
+              onChange={handleChange}
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              style={{ position: 'absolute', left: '-9999px', opacity: 0 }}
+            />
+            <button type="submit" className="btn btn--primary btn--full" disabled={status === 'sending'}>
+              {status === 'sending' ? 'Sending…' : 'Send Message'}
             </button>
             {status === 'success' && (
               <p className="form-note" role="status">
-                Your email app should open — if not, email me directly at {profile.email}.
+                Message sent ✅ I usually reply within 24 hours. Check your inbox for my reply.
+              </p>
+            )}
+            {status === 'error' && (
+              <p className="form-note" role="alert">
+                Sending failed — please email me directly at {profile.email} or message me on WhatsApp.
               </p>
             )}
           </form>

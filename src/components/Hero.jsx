@@ -156,13 +156,14 @@ export default function Hero() {
           <p className="hero__lead">{profile.bio}</p>
 
           <div className="hero__actions">
-            <a href="#my-websites" className="btn btn--primary">
-              View My Work
-            </a>
-            <Link to="/contact" className="btn btn--outline">
-              Get a Quote
+            <Link to="/contact" className="btn btn--primary">
+              Start a Project
             </Link>
+            <a href="#my-websites" className="btn btn--outline">
+              See My Work
+            </a>
           </div>
+          <p className="hero__microcopy">Free quote · Reply within 24 hours · No commitment</p>
 
           <dl className="hero__stats">
             {stats.map((item) => (

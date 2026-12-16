@@ -15,8 +15,11 @@ export default function CTASection() {
         </div>
         <div className="cta-section__actions">
           <Link to="/contact" className="btn btn--primary">
-            Get a Quote
+            Start a Project
           </Link>
+          <a href={profile.social.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn--outline">
+            WhatsApp me
+          </a>
           <a href={`mailto:${profile.email}`} className="btn btn--outline">
             Email me
           </a>

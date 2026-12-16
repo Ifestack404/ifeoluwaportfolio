@@ -2286,3 +2286,31 @@ p {
     grid-template-columns: 1fr;
   }
 }
+
+/* Buyer-conversion sections (Dribbble-pattern adaptation) */
+.hero__microcopy { margin-top: 0.7rem; font-size: 0.88rem; color: var(--text-muted, var(--text)); opacity: 0.85; }
+.services-strip { overflow: hidden; border-block: 1px solid var(--border); background: var(--accent); color: #1a1206; padding: 0.8rem 0; }
+.services-strip__track { display: flex; gap: 2.2rem; width: max-content; white-space: nowrap; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.85rem; animation: services-scroll 28s linear infinite; }
+.services-strip__track i { font-style: normal; margin-left: 2.2rem; }
+@keyframes services-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .services-strip__track { animation: none; } }
+.offers__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; align-items: start; }
+.offer-card { position: relative; border: 1px solid var(--border); border-radius: 1.2rem; padding: 1.6rem; background: var(--surface, transparent); display: grid; gap: 0.8rem; }
+.offer-card--featured { border-color: var(--accent); box-shadow: 0 18px 40px rgba(0,0,0,0.18); }
+.offer-card__pill { position: absolute; top: -0.8rem; left: 1.4rem; background: var(--accent); color: #1a1206; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.3rem 0.7rem; border-radius: 999px; }
+.offer-card__timeline { color: var(--accent); font-weight: 700; margin: 0; }
+.offer-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+.offer-card li { position: relative; padding-left: 1.6rem; }
+.offer-card li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+.faq__inner { max-width: 820px; }
+.faq__list { display: grid; gap: 0.8rem; }
+.faq__item { border: 1px solid var(--border); border-radius: 1rem; overflow: hidden; }
+.faq__item button { width: 100%; display: flex; justify-content: space-between; gap: 1rem; text-align: left; background: none; border: 0; color: inherit; font: inherit; font-weight: 700; padding: 1.1rem 1.3rem; cursor: pointer; min-height: 44px; }
+.faq__item p { margin: 0; padding: 0 1.3rem 1.2rem; line-height: 1.65; }
+.mobile-cta { display: none; }
+@media (max-width: 820px) {
+  .offers__grid { grid-template-columns: 1fr; }
+  .mobile-cta { display: flex; gap: 0.7rem; position: fixed; left: 0.8rem; right: 0.8rem; bottom: 0.8rem; z-index: 60; padding: 0.6rem; border-radius: 1rem; border: 1px solid var(--border); background: var(--bg); box-shadow: 0 16px 40px rgba(0,0,0,0.28); }
+  .mobile-cta .btn { flex: 1; text-align: center; justify-content: center; min-height: 48px; }
+  body { padding-bottom: 5.2rem; }
+}

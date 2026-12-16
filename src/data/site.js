@@ -25,7 +25,7 @@ export const profile = {
   email: 'ifestack404@gmail.com',
   phone: '08055246808',
   location: 'Available for remote work worldwide',
-  availability: 'Open for new projects',
+  availability: 'Available for new projects · Lagos, Nigeria (GMT+1)',
   fiverrUrl: '',
   social: {
     github: 'https://github.com/Ifestack404',

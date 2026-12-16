@@ -16,22 +16,22 @@ export default function Contact() {
     try {
       const controller = new AbortController()
       const timeout = setTimeout(() => controller.abort(), 12000)
-      const response = await fetch(`https://formsubmit.co/ajax/${profile.email}`, {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         signal: controller.signal,
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
+          access_key: 'cee63485-5154-4332-9c36-920c3410c3f4',
           name: form.name,
           email: form.email,
           message: form.message,
-          _subject: `New project inquiry from ${form.name} — IFE STACK portfolio`,
-          _template: 'table',
-          _captcha: 'false',
+          subject: `New project inquiry from ${form.name} — IFE STACK portfolio`,
+          from_name: 'IFE STACK Portfolio',
         }),
       })
       clearTimeout(timeout)
       const data = await response.json().catch(() => ({}))
-      if (!response.ok || data.success === 'false') throw new Error('send failed')
+      if (!response.ok || data.success !== true) throw new Error('send failed')
       setStatus('success')
       setForm({ name: '', email: '', message: '', company: '' })
     } catch {

@@ -40,14 +40,21 @@ export default function Contact() {
             </div>
 
             <div className="contact__social">
-              <a href={profile.fiverrUrl} target="_blank" rel="noopener noreferrer">
-                Fiverr
-              </a>
+              {profile.fiverrUrl && (
+                <a href={profile.fiverrUrl} target="_blank" rel="noopener noreferrer">
+                  Fiverr
+                </a>
+              )}
               <a href={profile.social.github} target="_blank" rel="noopener noreferrer">
                 GitHub
               </a>
-              <a href={profile.social.linkedin} target="_blank" rel="noopener noreferrer">
-                LinkedIn
+              {profile.social.linkedin && (
+                <a href={profile.social.linkedin} target="_blank" rel="noopener noreferrer">
+                  LinkedIn
+                </a>
+              )}
+              <a href={profile.social.twitter} target="_blank" rel="noopener noreferrer">
+                X / Twitter
               </a>
               <a href={profile.social.whatsapp} target="_blank" rel="noopener noreferrer">
                 WhatsApp

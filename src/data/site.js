@@ -2,37 +2,37 @@
 
 export const brand = {
   name: 'IFE STACK',
-  tagline: 'Full-Stack Web Developer & Digital Craftsman',
+  tagline: 'AI Builder & Web Developer',
   description:
     'Custom websites and digital experiences built from scratch for ambitious brands worldwide. Fast, modern, and designed to help your business grow.',
 }
 
 export const profile = {
   name: 'IFE STACK',
-  role: 'Full-Stack Web Developer',
+  role: 'AI Builder & Web Developer',
   headline: 'I build fast, modern websites',
   headlineAccent: 'that help businesses grow.',
   bio: `I design, build, and launch custom websites for businesses that need to look credible online and turn visitors into clients.`,
   about: {
     headline: 'A developer who treats your website like a business asset',
     lead:
-      'I am IFE STACK — a full-stack web developer building custom websites for founders, brands, and clients who need more than a template.',
+      'I am IFE STACK — an AI builder and web developer building custom websites and MVPs for founders, brands, and clients who need more than a template.',
     story: [
       'I handle design, development, and launch in one place. That means a clear process, a professional result, and a site that works on every device — without handing your project between three different people.',
       'Every website is coded from scratch for your brand. You get regular updates, a realistic timeline, and the finished source files when we go live.',
     ],
   },
   email: 'ifestack404@gmail.com',
-  phone: '08143010299',
+  phone: '08055246808',
   location: 'Available for remote work worldwide',
   availability: 'Open for new projects',
-  fiverrUrl: 'https://www.fiverr.com/yourusername',
+  fiverrUrl: '',
   social: {
     github: 'https://github.com/Ifestack404',
-    linkedin: 'https://linkedin.com/in/yourusername',
+    linkedin: 'https://www.linkedin.com/in/ifeoluwa-stack-300545445',
     twitter: 'https://x.com/Ogunromila9299',
     facebook: 'https://www.facebook.com/profile.php?id=61591598579306',
-    whatsapp: 'https://wa.me/15551234567',
+    whatsapp: 'https://wa.me/2348055246808',
   },
 }
 
@@ -70,9 +70,9 @@ export const pageMeta = {
 }
 
 export const stats = [
-  { value: '15+', label: 'Websites delivered' },
-  { value: '100%', label: 'Client satisfaction' },
+  { value: '3', label: 'Live demos to review' },
   { value: '2–4 wks', label: 'Typical turnaround' },
+  { value: '24 hrs', label: 'Usual reply time' },
 ]
 
 export const services = [
@@ -121,90 +121,38 @@ export const projectCategories = [
 export const projects = [
   {
     id: 1,
-    title: 'Nova Consulting',
-    category: 'business',
-    client: 'Nova Consulting Ltd',
-    description:
-      'Corporate website for a consulting firm with service pages, team section, and contact funnel.',
-    tech: ['HTML', 'CSS', 'JavaScript'],
-    websiteUrl: 'https://your-website-link-here.com',
+    title: 'CineStream',
+    category: 'landing',
+    client: 'Concept demo',
+    description: 'Streaming-style browsing interface with genres and watchlists.',
+    tech: ['React', 'CSS', 'JavaScript'],
+    websiteUrl: 'https://cinestream-1a4a.vercel.app/',
     githubUrl: null,
     featured: true,
-    accent: '#0ea5e9',
-    // image: '/projects/nova-consulting.png',
+    accent: '#e50914',
   },
   {
     id: 2,
-    title: 'FreshMart Grocery',
+    title: "Maison D'Or",
     category: 'ecommerce',
-    client: 'FreshMart',
-    description:
-      'Online grocery store with category browsing, product cards, and streamlined checkout UX.',
+    client: 'Concept demo',
+    description: 'Elegant jewellery storefront concept with a premium product showcase.',
     tech: ['React', 'CSS', 'JavaScript'],
-    websiteUrl: 'https://your-second-website.com',
+    websiteUrl: 'https://friend-finder-delta.vercel.app/',
     githubUrl: null,
     featured: true,
-    accent: '#10b981',
+    accent: '#c9a227',
   },
   {
     id: 3,
-    title: 'Pulse Fitness Launch',
-    category: 'landing',
-    client: 'Pulse Fitness',
-    description:
-      'High-converting landing page for a gym membership campaign with pricing and signup CTA.',
-    tech: ['HTML', 'CSS', 'JavaScript'],
-    websiteUrl: 'https://your-third-website.com',
-    githubUrl: null,
-    featured: true,
-    accent: '#f59e0b',
-  },
-  {
-    id: 4,
-    title: 'Artisan Café',
-    category: 'business',
-    description:
-      'Restaurant site with menu, hours, gallery, and reservation contact — optimized for mobile.',
-    tech: ['React', 'CSS'],
-    websiteUrl: '',
-    githubUrl: null,
-    featured: false,
-    accent: '#ec4899',
-  },
-  {
-    id: 5,
-    title: 'StyleHub Fashion',
-    category: 'ecommerce',
-    description:
-      'Fashion boutique storefront with filters, wishlist UI, and responsive product grid.',
-    tech: ['React', 'CSS', 'JavaScript'],
-    websiteUrl: '',
-    githubUrl: null,
-    featured: false,
-    accent: '#8b5cf6',
-  },
-  {
-    id: 6,
-    title: 'CloudSync SaaS',
-    category: 'landing',
-    description:
-      'SaaS product landing with feature highlights, pricing table, and demo request form.',
-    tech: ['HTML', 'CSS', 'JavaScript'],
-    websiteUrl: '',
-    githubUrl: null,
-    featured: false,
-    accent: '#6366f1',
-  },
-  {
-    id: 7,
     title: 'DonAI Cinematic Story',
     category: 'business',
-    description:
-      'Cinematic storytelling website with immersive visuals, motion, and modern layout for creative brands.',
+    client: 'Personal project',
+    description: 'Cinematic storytelling website with immersive visuals and motion.',
     tech: ['React', 'CSS', 'JavaScript'],
     websiteUrl: 'https://donai-cinematic-story.vercel.app/',
     githubUrl: null,
-    featured: false,
+    featured: true,
     accent: '#22c55e',
   },
 ]
@@ -220,6 +168,9 @@ export const skills = [
   'SEO Basics',
   'UI/UX Principles',
   'Cross-Browser Testing',
+  'Supabase',
+  'Vercel Deployment',
+  'Paystack / Korapay Integration',
 ]
 
 export const processSteps = [
@@ -245,26 +196,7 @@ export const processSteps = [
   },
 ]
 
-export const testimonials = [
-  {
-    quote:
-      'Delivered exactly what we needed — a professional site that our customers actually use. Communication was clear throughout.',
-    name: 'Sarah K.',
-    role: 'Small Business Owner',
-  },
-  {
-    quote:
-      'Fast turnaround and great attention to detail. Our landing page conversion improved noticeably after launch.',
-    name: 'James M.',
-    role: 'Marketing Lead',
-  },
-  {
-    quote:
-      'He understood our vision quickly and built a modern store that works perfectly on phones. Highly recommend.',
-    name: 'Priya R.',
-    role: 'E-Commerce Founder',
-  },
-]
+export const testimonials = []
 
 export const whyHire = [
   'Built from scratch — no bloated templates',

@@ -1,13 +1,14 @@
 import { testimonials } from '../data/site'
 
 export default function Testimonials() {
+  if (!testimonials.length) return null
+
   return (
     <section className="testimonials section">
       <div className="container">
         <div className="section-header">
           <p className="eyebrow">Testimonials</p>
           <h2>What clients say</h2>
-          <p>Social proof helps buyers trust your work. Update with real reviews.</p>
         </div>
 
         <div className="testimonials__grid">

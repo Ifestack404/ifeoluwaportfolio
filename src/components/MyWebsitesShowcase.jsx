@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { myWebsites } from '../data/myWebsites'
-import { formatWebsiteDomain, isValidWebsiteUrl } from '../utils/websiteUrl'
+import { isValidWebsiteUrl } from '../utils/websiteUrl'
 
 export default function MyWebsitesShowcase() {
   const liveSites = myWebsites.filter((site) => isValidWebsiteUrl(site.url))
@@ -12,14 +12,14 @@ export default function MyWebsitesShowcase() {
           <p className="eyebrow">Portfolio — live work</p>
           <h2>Websites you can open and review right now</h2>
           <p>
-            These are real projects I designed and developed. Click through, test them on your
-            phone, and see the standard I deliver before you hire.
+            Live demos and personal projects I designed and developed, labelled honestly.
+            Click through, test them on your phone, and see the standard I deliver before
+            you hire.
           </p>
         </div>
 
         <div className="portfolio-work__grid">
           {liveSites.map((site) => {
-            const domain = formatWebsiteDomain(site.url)
 
             return (
               <article key={site.id} className="portfolio-card">
@@ -34,7 +34,7 @@ export default function MyWebsitesShowcase() {
                     <i />
                     <i />
                     <i />
-                    <em>{domain}</em>
+                    <em>{site.name}</em>
                   </span>
                   <span className="portfolio-card__stage">
                     <img

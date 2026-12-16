@@ -614,7 +614,7 @@ p {
   display: flex;
   gap: 1.25rem;
   width: max-content;
-  animation: hero-marquee-scroll 55s linear infinite;
+  animation: hero-marquee-scroll 30s linear infinite;
   will-change: transform;
 }
 

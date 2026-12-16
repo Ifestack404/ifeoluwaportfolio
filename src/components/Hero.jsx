@@ -80,7 +80,7 @@ function HeroShowcase() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
     const timer = setInterval(
       () => setIndex((value) => (value + 1) % marqueeItems.length),
-      3200,
+      2200,
     )
     return () => clearInterval(timer)
   }, [paused])

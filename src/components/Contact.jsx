@@ -14,8 +14,11 @@ export default function Contact() {
     if (form.company) return // honeypot: bots fill this, humans never see it
     setStatus('sending')
     try {
+      const controller = new AbortController()
+      const timeout = setTimeout(() => controller.abort(), 12000)
       const response = await fetch(`https://formsubmit.co/ajax/${profile.email}`, {
         method: 'POST',
+        signal: controller.signal,
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           name: form.name,
@@ -26,6 +29,7 @@ export default function Contact() {
           _captcha: 'false',
         }),
       })
+      clearTimeout(timeout)
       const data = await response.json().catch(() => ({}))
       if (!response.ok || data.success === 'false') throw new Error('send failed')
       setStatus('success')
@@ -132,7 +136,15 @@ export default function Contact() {
             )}
             {status === 'error' && (
               <p className="form-note" role="alert">
-                Sending failed — please email me directly at {profile.email} or message me on WhatsApp.
+                Sending failed — tap{' '}
+                <a
+                  href={`${profile.social.whatsapp}?text=${encodeURIComponent(`Hi IFE STACK, I'm ${form.name}. ${form.message}`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp me
+                </a>{' '}
+                instead, or email {profile.email}.
               </p>
             )}
           </form>

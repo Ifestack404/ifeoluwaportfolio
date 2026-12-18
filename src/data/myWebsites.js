@@ -14,6 +14,15 @@ export const myWebsites = [
       'A multi-page American–Nigerian clothing store: 36 styles, USD/NGN toggle, carousel hero, filters, product pages, cart with promo codes, checkout, order tracking, wishlist, lookbook and an admin dashboard — built with a full shadcn/ui component system.',
   },
   {
+    id: 8,
+    name: 'Soundforge',
+    url: 'https://therealmusic.vercel.app/',
+    image: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=80',
+    category: 'Personal project · Music platform',
+    description:
+      'A music platform where artists generate original tracks from a prompt, publish their music, and listeners stream, like and playlist — with Spotify search integration, a persistent player, mood discovery and a mobile tab-bar experience.',
+  },
+  {
     id: 6,
     name: 'World Globe',
     url: 'https://map-website-gold.vercel.app/?country=Nigeria',

@@ -20,6 +20,7 @@ export default function MyWebsitesShowcase() {
 
         <div className="portfolio-work__grid">
           {liveSites.map((site) => {
+            const isCode = site.url.includes('github.com')
 
             return (
               <article key={site.id} className="portfolio-card">
@@ -28,7 +29,7 @@ export default function MyWebsitesShowcase() {
                   className="portfolio-card__preview"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`Open ${site.name} live website`}
+                  aria-label={isCode ? `View ${site.name} code on GitHub` : `Open ${site.name} live website`}
                 >
                   <span className="portfolio-card__chrome" aria-hidden="true">
                     <i />
@@ -39,7 +40,7 @@ export default function MyWebsitesShowcase() {
                   <span className="portfolio-card__stage">
                     <img
                       src={site.image}
-                      alt={`${site.name} live website`}
+                      alt={`${site.name} preview`}
                       className="portfolio-card__image"
                       width={1280}
                       height={800}
@@ -61,7 +62,7 @@ export default function MyWebsitesShowcase() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Visit live site
+                      {isCode ? 'View code' : 'Visit live site'}
                     </a>
                     <Link to="/contact" className="portfolio-card__ask">
                       I want a site like this

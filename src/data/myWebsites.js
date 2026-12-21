@@ -38,7 +38,7 @@ export const myWebsites = [
     image: '/portfolio/stackchat.svg',
     category: 'Concept demo · AI chatbot',
     description:
-      'An AI chatbot for businesses — answers customer questions instantly, captures leads, and hands off to WhatsApp. Live demo with restaurant, salon and store modes.',
+      'An AI chatbot for businesses — answers customer questions instantly, captures leads, and hands off to WhatsApp. Demo build with restaurant, salon and store modes — code on GitHub, live deployment coming.',
   },
   {
     id: 2,

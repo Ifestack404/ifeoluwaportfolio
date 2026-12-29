@@ -14,6 +14,15 @@ export const myWebsites = [
       'A multi-page American–Nigerian clothing store: 36 styles, USD/NGN toggle, carousel hero, filters, product pages, cart with promo codes, checkout, order tracking, wishlist, lookbook and an admin dashboard — built with a full shadcn/ui component system.',
   },
   {
+    id: 9,
+    name: 'StackFit',
+    url: 'https://stackfit-cyan.vercel.app/',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80',
+    category: 'Concept demo · Fitness app',
+    description:
+      'A fitness coaching app you can install on your phone: 8 programs, 18 workouts with form videos, a weekly plan builder, progress tracking with charts, BMI/calorie calculators, coach booking and Supabase accounts that sync your data.',
+  },
+  {
     id: 8,
     name: 'Soundforge',
     url: 'https://therealmusic.vercel.app/',

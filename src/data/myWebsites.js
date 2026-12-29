@@ -67,13 +67,4 @@ export const myWebsites = [
     description:
       'A jewellery storefront concept with an elegant product showcase — the standard of presentation a premium brand can send to customers.',
   },
-  {
-    id: 4,
-    name: 'DonAI Cinematic Story',
-    url: 'https://donai-cinematic-story.vercel.app/',
-    image: '/portfolio/donai-cinematic.png',
-    category: 'Personal project · Brand / film',
-    description:
-      'My own cinematic storytelling site, with motion and atmosphere — made for creative brands that need to leave a strong first impression.',
-  },
 ]

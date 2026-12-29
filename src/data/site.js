@@ -76,7 +76,7 @@ export const pageMeta = {
 }
 
 export const stats = [
-  { value: '8', label: 'Live demos to review' },
+  { value: '7', label: 'Live demos to review' },
   { value: '2–4 wks', label: 'Typical turnaround' },
   { value: '24 hrs', label: 'Usual reply time' },
 ]
@@ -149,18 +149,6 @@ export const projects = [
     featured: true,
     accent: '#c9a227',
   },
-  {
-    id: 3,
-    title: 'DonAI Cinematic Story',
-    category: 'business',
-    client: 'Personal project',
-    description: 'Cinematic storytelling website with immersive visuals and motion.',
-    tech: ['React', 'CSS', 'JavaScript'],
-    websiteUrl: 'https://donai-cinematic-story.vercel.app/',
-    githubUrl: null,
-    featured: true,
-    accent: '#22c55e',
-  },
 ]
 
 export const skillCategories = [
@@ -204,7 +192,7 @@ export const skillCategories = [
       'Forms that land in your email or WhatsApp',
       'Third-party APIs connected to your product',
     ],
-    proof: 'Paystack and Korapay in my stack; live contact and lead forms on DonAI.',
+    proof: 'Paystack checkout with bank transfer and USSD, live in StackFit.',
   },
   {
     id: 'ai',

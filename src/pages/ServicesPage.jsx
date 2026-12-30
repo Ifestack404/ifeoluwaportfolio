@@ -12,8 +12,8 @@ export default function ServicesPage() {
     <main>
       <PageHeader
         eyebrow="Services"
-        title="Web development services"
-        description="From business websites to online stores — every project is coded by hand for your brand."
+        title="Web development & AI automation services"
+        description="From business websites and online stores to AI chatbots and automation workflows — every project is built for your brand and your customers."
       />
       <Services />
       <WorkProcess />

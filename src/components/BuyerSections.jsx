@@ -9,7 +9,7 @@ const stripItems = [
   'Booking Systems',
   'SaaS Dashboards',
   'Payments — Paystack & Korapay',
-  'Automations',
+  'AI Automation',
 ]
 
 export function ServicesStrip() {
@@ -39,6 +39,17 @@ const offers = [
     featured: true,
   },
   {
+    title: 'AI Automation',
+    timeline: 'Typically 1–3 weeks',
+    points: [
+      'AI chatbot trained on your business',
+      'WhatsApp / email auto-replies + lead capture',
+      'Booking, invoice & CRM workflows',
+      'OpenAI, Zapier, Make or n8n integrations',
+    ],
+    proof: { to: '/projects#stackchat-ai', label: 'See StackChat AI proof →' },
+  },
+  {
     title: 'AI Tool / MVP',
     timeline: 'Typically 2–4 weeks',
     points: ['Chatbot or automation', 'Login, dashboard & database', 'Paystack / Korapay payments', 'Launch-ready on Vercel'],
@@ -65,6 +76,11 @@ export function WaysToWork() {
                   <li key={point}>{point}</li>
                 ))}
               </ul>
+              {offer.proof && (
+                <p className="offer-card__proof">
+                  <Link to={offer.proof.to}>{offer.proof.label}</Link>
+                </p>
+              )}
               <Link to="/contact" className={`btn ${offer.featured ? 'btn--primary' : 'btn--outline'}`}>
                 Start a Project
               </Link>
@@ -77,6 +93,10 @@ export function WaysToWork() {
 }
 
 const faqs = [
+  {
+    q: 'Can you automate replies and follow-ups for my business?',
+    a: 'Yes — that is my AI Automation service. I build AI chatbots, WhatsApp and email auto-replies with lead capture, plus booking, invoice and CRM workflows connected through APIs and tools like OpenAI, Zapier, Make or n8n. A typical automation build takes 1–3 weeks; see the StackChat AI demo in Projects for proof.',
+  },
   {
     q: 'How do payments work?',
     a: 'We agree the full price before I start. You pay a deposit to begin, and the balance when the site is live and you have approved it. No surprise charges in between.',

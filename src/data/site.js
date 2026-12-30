@@ -63,7 +63,7 @@ export const pageMeta = {
   services: {
     title: `Services | ${brand.name}`,
     description:
-      'Business websites, landing pages, e-commerce, and redesigns — professional web development services.',
+      'Business websites, landing pages, e-commerce, AI automation, chatbots and workflow integrations — professional web development and AI automation services.',
   },
   projects: {
     title: `Portfolio | ${brand.name}`,
@@ -105,6 +105,13 @@ export const services = [
     description:
       'Online shops with product catalogs, carts, and checkout flows tailored to your products.',
     icon: '▣',
+  },
+  {
+    title: 'AI Automation',
+    description:
+      'AI chatbots, WhatsApp and email auto-replies with lead capture, booking, invoice and CRM workflows, content automation and API integrations (OpenAI, Zapier, Make, n8n) that save your team hours every week.',
+    icon: '✦',
+    link: { to: '/projects#stackchat-ai', label: 'See StackChat AI proof →' },
   },
   {
     title: 'Redesign & Updates',
@@ -205,14 +212,15 @@ export const skillCategories = [
     icon: '🤖',
     title: 'AI & Automation',
     description: 'AI features and workflows that save you hours every week.',
-    tools: ['AI APIs', 'Chatbots', 'Automation', 'GitHub', 'Vercel'],
+    tools: ['OpenAI APIs', 'Chatbots', 'WhatsApp', 'Zapier / Make / n8n', 'Webhooks'],
     includes: [
       'Chatbots that answer customers from your own content',
-      'Automated follow-ups, summaries and reports',
+      'WhatsApp/email auto-replies, lead capture and CRM follow-ups',
+      'Booking, invoice and content workflows connected by API',
       'AI-assisted building for faster, cheaper MVPs',
       'Deployment and updates handled end to end',
     ],
-    proof: 'This portfolio — built, animated and deployed with an AI workflow.',
+    proof: 'StackChat AI — chatbot demo with lead capture and WhatsApp handoff.',
   },
 ]
 

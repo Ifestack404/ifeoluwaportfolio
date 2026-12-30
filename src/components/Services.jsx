@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { services } from '../data/site'
 
 export default function Services() {
@@ -12,6 +13,11 @@ export default function Services() {
               </span>
               <h3>{service.title}</h3>
               <p>{service.description}</p>
+              {service.link && (
+                <p className="service-card__link">
+                  <Link to={service.link.to}>{service.link.label}</Link>
+                </p>
+              )}
             </article>
           ))}
         </div>

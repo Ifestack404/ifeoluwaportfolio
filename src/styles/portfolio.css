@@ -1179,7 +1179,7 @@ p {
 /* Services */
 .services__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 1.25rem;
 }
 
@@ -2294,11 +2294,13 @@ p {
 .services-strip__track i { font-style: normal; margin-left: 2.2rem; }
 @keyframes services-scroll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .services-strip__track { animation: none; } }
-.offers__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; align-items: start; }
+.offers__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; align-items: start; }
 .offer-card { position: relative; border: 1px solid var(--border); border-radius: 1.2rem; padding: 1.6rem; background: var(--surface, transparent); display: grid; gap: 0.8rem; }
 .offer-card--featured { border-color: var(--accent); box-shadow: 0 18px 40px rgba(0,0,0,0.18); }
 .offer-card__pill { position: absolute; top: -0.8rem; left: 1.4rem; background: var(--accent); color: #1a1206; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.3rem 0.7rem; border-radius: 999px; }
 .offer-card__timeline { color: var(--accent); font-weight: 700; margin: 0; }
+.offer-card__proof, .service-card__link { margin: 0; font-weight: 700; }
+.offer-card__proof a, .service-card__link a { color: var(--accent); }
 .offer-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
 .offer-card li { position: relative; padding-left: 1.6rem; }
 .offer-card li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }

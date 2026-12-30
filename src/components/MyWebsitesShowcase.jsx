@@ -23,7 +23,7 @@ export default function MyWebsitesShowcase() {
             const isCode = site.url.includes('github.com')
 
             return (
-              <article key={site.id} className="portfolio-card">
+              <article key={site.id} id={site.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')} className="portfolio-card">
                 <a
                   href={site.url.trim()}
                   className="portfolio-card__preview"

@@ -23,6 +23,15 @@ export const myWebsites = [
       'A fitness coaching app you can install on your phone: 8 programs, 18 workouts with form videos, a weekly plan builder, progress tracking with charts, BMI/calorie calculators, coach booking and Supabase accounts that sync your data.',
   },
   {
+    id: 10,
+    name: 'StackRide',
+    url: 'https://stackride.vercel.app/',
+    image: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1200&q=80',
+    category: 'Concept demo · Ride-hailing app',
+    description:
+      'A ride-hailing platform you can install on your phone: map booking in Lagos and Houston with real routing and upfront fares, driver matching with live GPS trip tracking, Paystack payments and wallet, driver/rider accounts with profiles, and driver + admin dashboards — real-launch APIs wired for Maps, SMS OTP, push and KYC.',
+  },
+  {
     id: 8,
     name: 'Soundforge',
     url: 'https://therealmusic.vercel.app/',

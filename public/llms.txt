@@ -30,10 +30,11 @@
 - Stack: React, Vite, JavaScript, Supabase (Postgres, Auth, Storage), Paystack and Korapay payments, WhatsApp and form integrations, AI APIs, GitHub, Vercel deployment
 - Pricing: agreed in full before work starts; deposit to begin, balance when the site is live and approved. Request a free quote for project pricing.
 
-## Live demos (7 — concept demos and personal projects, honestly labelled)
+## Live demos (8 — concept demos and personal projects, honestly labelled)
 
 - Velvet Thread — e-commerce clothing store (US/Nigeria, NGN/USD, cart, checkout): https://velvet-thread-rho.vercel.app/
 - StackFit — fitness coaching app (exercise form videos, Google + email accounts, Supabase sync, Paystack paywall with bank transfer/USSD, installable PWA): https://stackfit-cyan.vercel.app/
+- StackRide — ride-hailing app (map booking Lagos/Houston, real routing, driver matching, live GPS, Paystack + wallet, driver/rider accounts and profiles, driver/admin dashboards, installable PWA, real-launch APIs wired): https://stackride.vercel.app/
 - Soundforge — music platform (generate, publish and listen; catalog search, full songs): https://therealmusic.vercel.app/
 - World Globe — interactive 3D globe and country data product: https://map-website-gold.vercel.app/?country=Nigeria
 - StackChat AI — AI chatbot for businesses (restaurant, salon and store demo modes; code on GitHub): https://github.com/Ifestack404/Stack-ai

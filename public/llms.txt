@@ -1,0 +1,59 @@
+# IFE STACK — AI Builder & Web Developer
+
+> IFE STACK is an AI builder and web developer based in Lagos, Nigeria (GMT+1),
+> building MVPs, business websites, e-commerce stores, AI chatbots and automation
+> for founders and businesses, remotely worldwide. Free quote, no commitment,
+> reply usually within 24 hours.
+
+## Who
+
+- Name / brand: IFE STACK
+- Role: AI Builder & Web Developer (vibe coder, AI-assisted product development)
+- Location: Lagos, Nigeria (GMT+1) — overlaps UK/EU hours and US mornings
+- Availability: Available for new projects
+- Email: ifestack404@gmail.com
+- WhatsApp: +234 805 524 6808 (https://wa.me/2348055246808)
+- GitHub: https://github.com/Ifestack404
+- LinkedIn: https://www.linkedin.com/in/ifeoluwa-stack-300545445
+- Portfolio: https://ifeoluwaportfolio-ten.vercel.app/
+
+## Services
+
+- Landing Page Sprint — focused landing page for campaigns and lead generation, typically about 1 week
+- Business Website — complete multi-page website or e-commerce store, typically 2–3 weeks
+- AI Tool / MVP — AI chatbot, automation or MVP with accounts, database and payments, typically 2–4 weeks
+- Stack: React, Vite, JavaScript, Supabase (Postgres, Auth, Storage), Paystack and Korapay payments, WhatsApp and form integrations, AI APIs, GitHub, Vercel deployment
+- Pricing: agreed in full before work starts; deposit to begin, balance when the site is live and approved. Request a free quote for project pricing.
+
+## Live demos (7 — concept demos and personal projects, honestly labelled)
+
+- Velvet Thread — e-commerce clothing store (US/Nigeria, NGN/USD, cart, checkout): https://velvet-thread-rho.vercel.app/
+- StackFit — fitness coaching app (exercise form videos, Google + email accounts, Supabase sync, Paystack paywall with bank transfer/USSD, installable PWA): https://stackfit-cyan.vercel.app/
+- Soundforge — music platform (generate, publish and listen; catalog search, full songs): https://therealmusic.vercel.app/
+- World Globe — interactive 3D globe and country data product: https://map-website-gold.vercel.app/?country=Nigeria
+- StackChat AI — AI chatbot for businesses (restaurant, salon and store demo modes; code on GitHub): https://github.com/Ifestack404/Stack-ai
+- CineStream — streaming-style demo with 44 playable legal full movies, search, accounts and avatars: https://cinestream-1a4a.vercel.app/
+- Maison D'Or — luxury jewellery e-commerce concept: https://friend-finder-delta.vercel.app/
+
+## Pages
+
+- Home: https://ifeoluwaportfolio-ten.vercel.app/
+- Projects: https://ifeoluwaportfolio-ten.vercel.app/projects
+- Services: https://ifeoluwaportfolio-ten.vercel.app/services
+- About: https://ifeoluwaportfolio-ten.vercel.app/about
+- Skills: https://ifeoluwaportfolio-ten.vercel.app/skills
+- Contact / start a project: https://ifeoluwaportfolio-ten.vercel.app/contact
+
+## Process
+
+1. Discovery — goals, audience, what success looks like
+2. Design & plan — structure, pages, visual direction before code
+3. Development — clean code, responsive layouts, regular updates
+4. Launch & support — testing, approval, go-live, source code and accounts handed over (no lock-in)
+
+## FAQ
+
+- Outside Nigeria? Yes — remote worldwide from Lagos (GMT+1), WhatsApp or email.
+- Timeline? Landing page about a week; business website or MVP usually 2–4 weeks.
+- Ownership? Code, content and accounts are handed over completely.
+- After launch? Revisions included during the build; support available after launch.

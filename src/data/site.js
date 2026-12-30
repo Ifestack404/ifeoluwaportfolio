@@ -39,6 +39,7 @@ export const profile = {
 export const navLinks = [
   { path: '/', label: 'Home', end: true },
   { path: '/about', label: 'About' },
+  { path: '/team', label: 'Team' },
   { path: '/services', label: 'Services' },
   { path: '/projects', label: 'Projects' },
   { path: '/skills', label: 'Skills' },
@@ -53,6 +54,11 @@ export const pageMeta = {
   about: {
     title: `About | ${brand.name}`,
     description: `Meet the developer behind ${brand.name} — custom websites, a clear process, and work you can review before you hire.`,
+  },
+  team: {
+    title: `Team | ${brand.name}`,
+    description:
+      'Meet the IFE STACK team — Olaniran Oluwafemi (FemiSaint), full-stack developer and AI engineer building websites, web and mobile apps, and AI automations that create real business value.',
   },
   services: {
     title: `Services | ${brand.name}`,
@@ -259,3 +265,19 @@ export const whyHire = [
 ]
 
 export const portraitSrc = '/6051107654890884924%20(1).jpg'
+
+export const team = [
+  {
+    name: 'Olaniran Oluwafemi',
+    alias: 'Also Olaniran Femi / FemiSaint',
+    role: 'Full-Stack Developer · AI Engineer',
+    photo: '/team/femi.svg',
+    portfolioUrl: 'https://www.femisaint.online/',
+    bio: [
+      "I'm Olaniran Oluwafemi (also Olaniran Femi / FemiSaint) — a full-stack developer and AI engineer building software that creates real business value.",
+      'I use AI as a force multiplier to design, develop, and ship websites, web applications, mobile apps, game-related experiences, interactive configurators, and AI automations — not demos that die in a sandbox.',
+      'Clients hire me when they need someone who can own product thinking and engineering: clear architecture, fast iteration, and interfaces that feel intentional.',
+      "Outside client work, I'm the founder of Zumelia (Meet. Collaborate. Earn.) — my own social product. You'll see it in my projects; this portfolio is mainly about what I can build for you.",
+    ],
+  },
+]

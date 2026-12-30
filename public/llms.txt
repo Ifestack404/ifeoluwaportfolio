@@ -17,6 +17,10 @@
 - LinkedIn: https://www.linkedin.com/in/ifeoluwa-stack-300545445
 - Portfolio: https://ifeoluwaportfolio-ten.vercel.app/
 
+## Team
+
+- Olaniran Oluwafemi (also Olaniran Femi / FemiSaint) — Full-Stack Developer · AI Engineer on the IFE STACK team. Builds websites, web applications, mobile apps, game-related experiences, interactive configurators and AI automations; founder of Zumelia (Meet. Collaborate. Earn.). Portfolio: https://www.femisaint.online/ — Team page: https://ifeoluwaportfolio-ten.vercel.app/team
+
 ## Services
 
 - Landing Page Sprint — focused landing page for campaigns and lead generation, typically about 1 week

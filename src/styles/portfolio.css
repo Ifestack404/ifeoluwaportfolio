@@ -2340,3 +2340,27 @@ p {
 
 /* About photo card sits on a dark overlay in both themes — keep its text light */
 .about__photo-meta strong { color: #fff; }
+
+/* Team — mirrors the About layout so the design stays consistent */
+.team__member + .team__member {
+  margin-top: 3.5rem;
+}
+
+.team__image {
+  object-position: 50% 18%;
+}
+
+.team__content h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.team__content .about__lead {
+  margin-bottom: 1rem;
+}
+
+.team__content p + p {
+  margin-top: 1rem;
+}

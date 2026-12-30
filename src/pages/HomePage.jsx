@@ -6,6 +6,7 @@ import SkillsSection from '../components/SkillsSection'
 import CTASection from '../components/CTASection'
 import WorkProcess from '../components/WorkProcess'
 import About from '../components/About'
+import Team from '../components/Team'
 import { ServicesStrip, WaysToWork, Faq } from '../components/BuyerSections'
 import { pageMeta } from '../data/site'
 
@@ -21,6 +22,7 @@ export default function HomePage() {
       <WaysToWork />
       <WorkProcess />
       <About />
+      <Team />
       <Faq />
       <Testimonials />
       <CTASection />
